@@ -8,24 +8,24 @@ Personal projects with private code, built with AI coding tools such as Claude C
 
 ### TermForge · `TypeScript` `Electron`
 A local-first Windows app for finding jobs, tailoring applications and tracking responses. It keeps resume data in an encrypted vault and asks before it submits anything.
-**Status:** release candidate, tested with invented data.
+<br>**Status:** release candidate, tested with invented data.
 
 ### PhoneBox Control Deck · `PowerShell` `HTML/JS`
 An old Galaxy Tab A turned into an always-on control deck for my laptop, with custom widgets, instant buttons and self-recovery. Built on the open-source [PhoneBox](https://github.com/ersinkoc/phonebox).
-**Status:** v1.0.0, in daily use.
+<br>**Status:** v1.0.0, in daily use.
 
 ### Free My Fire · `Fire TV`
 A cleaner, faster home screen for my Fire TV Stick 4K, with a custom layout and live Toronto weather.
-**Status:** in use at home.
+<br>**Status:** in use at home.
 
 ### Knights of Evervale · `Godot` `GDScript`
 A 2D fantasy action platformer with precise movement and readable combat, covered by automated tests.
-**Status:** first chapter playable, on hold while I rework the creative direction.
+<br>**Status:** first chapter playable, on hold while I rework the creative direction.
 
 ### Blocktop Bounders · `Roblox` `Luau`
 An original 2.5D co-op platformer for one to four players.
-**Status:** working framework, gameplay and visuals still being polished.
+<br>**Status:** working framework, gameplay and visuals still being polished.
 
 ### Zeno · `JavaScript` `Electron`
 A personal AI assistant for Windows with memory, a permission gate and an activity log.
-**Status:** early version, text only.
+<br>**Status:** early version, text only.
