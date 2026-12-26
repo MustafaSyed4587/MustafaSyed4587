@@ -29,7 +29,3 @@ A personal AI assistant for Windows with memory, a permission gate and an activi
 ### Knights of Evervale · `Godot` `GDScript`
 A 2D fantasy action platformer with precise movement and readable combat, covered by automated tests.
 <br>**Status:** first chapter playable, on hold while I rework the creative direction.
-
-### Blocktop Bounders · `Roblox` `Luau`
-An original 2.5D co-op platformer for one to four players.
-<br>**Status:** working framework, gameplay and visuals still being polished.

@@ -86,7 +86,6 @@ Private code, built with AI coding tools. [Details →](LAB.md)
 | **Free My Fire** | Cleaner, faster home screen for Fire TV | Fire TV |
 | **Zeno** | Personal AI assistant for Windows | JavaScript, Electron |
 | **Knights of Evervale** | 2D fantasy action platformer | Godot, GDScript |
-| **Blocktop Bounders** | Co-op platformer | Roblox, Luau |
 
 ## Skills
 
