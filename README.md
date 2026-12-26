@@ -5,6 +5,7 @@
 <p align="center"><b>Cybersecurity · Data · Business Technology</b> &nbsp;|&nbsp; Toronto, Canada</p>
 
 <p align="center">
+  <a href="mailto:mustafasyed50057@gmail.com"><img src="https://img.shields.io/badge/Email-222222?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://mustafa-syed.vercel.app"><img src="https://img.shields.io/badge/Portfolio-222222?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/mustafa-syed-742a8432a/"><img src="https://img.shields.io/badge/LinkedIn-222222?style=flat-square" alt="LinkedIn"></a>
   <a href="https://mustafa-syed.vercel.app/Mustafa_Syed_Resume.pdf"><img src="https://img.shields.io/badge/Resume-222222?style=flat-square&logo=readthedocs&logoColor=white" alt="Resume"></a>
