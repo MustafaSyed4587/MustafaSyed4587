@@ -6,6 +6,8 @@
 
 Personal projects with private code, built with AI coding tools such as Claude Code and Codex. Happy to walk through any of them.
 
+## Apps and tools
+
 ### TermForge · `TypeScript` `Electron`
 A local-first Windows app for finding jobs, tailoring applications and tracking responses. It keeps resume data in an encrypted vault and asks before it submits anything.
 <br>**Status:** release candidate, tested with invented data.
@@ -18,6 +20,12 @@ An old Galaxy Tab A turned into an always-on control deck for my laptop, with cu
 A cleaner, faster home screen for my Fire TV Stick 4K, with a custom layout and live Toronto weather.
 <br>**Status:** in use at home.
 
+### Zeno · `JavaScript` `Electron`
+A personal AI assistant for Windows with memory, a permission gate and an activity log.
+<br>**Status:** early version, text only.
+
+## Games
+
 ### Knights of Evervale · `Godot` `GDScript`
 A 2D fantasy action platformer with precise movement and readable combat, covered by automated tests.
 <br>**Status:** first chapter playable, on hold while I rework the creative direction.
@@ -25,7 +33,3 @@ A 2D fantasy action platformer with precise movement and readable combat, covere
 ### Blocktop Bounders · `Roblox` `Luau`
 An original 2.5D co-op platformer for one to four players.
 <br>**Status:** working framework, gameplay and visuals still being polished.
-
-### Zeno · `JavaScript` `Electron`
-A personal AI assistant for Windows with memory, a permission gate and an activity log.
-<br>**Status:** early version, text only.
