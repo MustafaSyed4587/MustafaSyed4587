@@ -81,6 +81,7 @@ Private code, built with AI coding tools. [Details →](LAB.md)
 
 | Project | What it is | Stack |
 | --- | --- | --- |
+| **Stratos** | Local sports forecasting and research app, paper money only | Python, FastAPI, React |
 | **TermForge** | Desktop app for job search and application tracking | TypeScript, Electron |
 | **PhoneBox Control Deck** | Old tablet turned into a laptop control panel | PowerShell, HTML/JS |
 | **Free My Fire** | Cleaner, faster home screen for Fire TV | Fire TV |

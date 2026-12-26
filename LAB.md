@@ -8,6 +8,10 @@ Personal projects with private code, built with AI coding tools such as Claude C
 
 ## Apps and tools
 
+### Stratos · `Python` `FastAPI` `React`
+A sports research app that runs on my own PC. It forecasts games as probabilities, compares them with market prices and keeps every forecast on record. Virtual money only.
+<br>**Status:** in active development. NBA works end to end; live accuracy is not yet established.
+
 ### TermForge · `TypeScript` `Electron`
 A local-first Windows app for finding jobs, tailoring applications and tracking responses. It keeps resume data in an encrypted vault and asks before it submits anything.
 <br>**Status:** release candidate, tested with invented data.
